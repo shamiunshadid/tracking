@@ -1,0 +1,9 @@
+
+/scripts/
+/lib/
+/includes/
+/modules/
+
+.vscode/
+pyvenv.cfg
+.env
